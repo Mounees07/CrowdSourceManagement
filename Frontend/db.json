@@ -4,6 +4,10 @@
       "id": "user-1",
       "name": "Ananya",
       "role": "user",
+      "username": "ananya_civic",
+      "email": "ananya@civicconnect.demo",
+      "phone": "+91 90000 11111",
+      "password": "Ananya@123",
       "homeLocation": {
         "latitude": 12.9716,
         "longitude": 77.5946
@@ -13,6 +17,10 @@
       "id": "user-2",
       "name": "Rahul",
       "role": "user",
+      "username": "rahul_civic",
+      "email": "rahul@civicconnect.demo",
+      "phone": "+91 90000 22222",
+      "password": "Rahul@123",
       "homeLocation": {
         "latitude": 12.9784,
         "longitude": 77.6408
@@ -22,6 +30,10 @@
       "id": "user-3",
       "name": "Meera",
       "role": "user",
+      "username": "meera_civic",
+      "email": "meera@civicconnect.demo",
+      "phone": "+91 90000 33333",
+      "password": "Meera@123",
       "homeLocation": {
         "latitude": 12.9352,
         "longitude": 77.6245
@@ -30,7 +42,11 @@
     {
       "id": "admin-1",
       "name": "City Admin",
-      "role": "admin"
+      "role": "admin",
+      "username": "city_admin",
+      "email": "admin@civicconnect.demo",
+      "phone": "+91 90000 99999",
+      "password": "Admin@123"
     }
   ],
   "issues": [
