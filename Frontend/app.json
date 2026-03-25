@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Crowd Source Issue Management",
+    "slug": "crowd-source-issue-management",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow Crowd Source Issue Management to access your location for issue reporting and nearby validation."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Crowd Source Issue Management to access your media to attach evidence.",
+          "cameraPermission": "Allow Crowd Source Issue Management to use your camera for issue evidence."
+        }
+      ]
+    ]
+  }
+}

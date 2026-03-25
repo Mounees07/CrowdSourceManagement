@@ -1,0 +1,88 @@
+{
+  "users": [
+    {
+      "id": "user-1",
+      "name": "Ananya",
+      "role": "user",
+      "homeLocation": {
+        "latitude": 12.9716,
+        "longitude": 77.5946
+      }
+    },
+    {
+      "id": "user-2",
+      "name": "Rahul",
+      "role": "user",
+      "homeLocation": {
+        "latitude": 12.9784,
+        "longitude": 77.6408
+      }
+    },
+    {
+      "id": "user-3",
+      "name": "Meera",
+      "role": "user",
+      "homeLocation": {
+        "latitude": 12.9352,
+        "longitude": 77.6245
+      }
+    },
+    {
+      "id": "admin-1",
+      "name": "City Admin",
+      "role": "admin"
+    }
+  ],
+  "issues": [
+    {
+      "id": "issue-1001",
+      "title": "Overflowing garbage near market",
+      "description": "Garbage has not been cleared for three days near the main market entrance.",
+      "category": "Sanitation",
+      "status": "resolved",
+      "reporterId": "user-1",
+      "createdAt": "2026-03-20T07:30:00.000Z",
+      "updatedAt": "2026-03-24T09:00:00.000Z",
+      "location": {
+        "latitude": 12.9722,
+        "longitude": 77.5941,
+        "address": "Main Market, Bengaluru"
+      },
+      "reportMedia": [
+        {
+          "id": "media-r1",
+          "uri": "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=800&q=60",
+          "type": "image"
+        }
+      ],
+      "resolutionMedia": [
+        {
+          "id": "media-res1",
+          "uri": "https://images.unsplash.com/photo-1528740561666-dc2479dc08ab?auto=format&fit=crop&w=800&q=60",
+          "type": "image"
+        }
+      ],
+      "adminNotes": "Area cleaned and bins replaced.",
+      "resolvedAt": "2026-03-24T09:00:00.000Z",
+      "validationEndsAt": "2026-03-31T09:00:00.000Z",
+      "reporterConfirmed": false,
+      "reactions": {
+        "likeBy": [
+          "user-2"
+        ],
+        "dislikeBy": []
+      }
+    }
+  ],
+  "notifications": [
+    {
+      "id": "note-1",
+      "userId": "user-1",
+      "issueId": "issue-1001",
+      "title": "Issue marked resolved",
+      "message": "City Admin uploaded proof for your issue. Please confirm the resolution.",
+      "read": false,
+      "createdAt": "2026-03-24T09:01:00.000Z"
+    }
+  ]
+}
